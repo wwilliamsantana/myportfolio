@@ -1,0 +1,490 @@
+@import "tailwindcss";
+:root {
+  --ink: #1C1813;
+  --ink-secondary: #514437;
+  --reading-font: Georgia, "Times New Roman", serif;
+  --gold: #B58B38;
+  --paper-base: #EBD0A7;
+  --paper-light: #F4DFBB;
+  --paper-aged: #C49C70;
+  --red: #812d23;
+  --line: color-mix(in srgb, var(--ink-secondary) 74%, var(--paper));
+  --paper: #E8D5B2;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  position: relative;
+  background-color: var(--paper-base);
+  color: var(--ink);
+  font:
+    18px/1.55 var(--reading-font);
+}
+main {
+  position: relative;
+  width: 100%;
+  margin: auto;
+  padding: 24px clamp(18px, 4vw, 66px) 40px;
+  min-height: 100vh;
+}
+a,
+button {
+  color: inherit;
+}
+a:hover,
+button:hover {
+  color: var(--red);
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+}
+button {
+  cursor: pointer;
+}
+.folio,
+.tag,
+nav,
+small,
+.rubric,
+.inklink {
+  font:
+    800 14px/1.2 "Barlow Condensed",
+    sans-serif;
+  letter-spacing: 0.12em;
+}
+.folio {
+  border-block: 1px solid;
+  padding: 7px 0;
+}
+.mast {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 8px;
+  padding: 12px 0 0;
+}
+h1 {
+  font:
+    400 clamp(40px, 8.8vw, 135px)/1.1 UnifrakturMaguntia,
+    serif;
+  text-align: center;
+}
+.crest {
+  font-size: clamp(24px, 5vw, 74px);
+  color: var(--red);
+  animation: turn 60s linear infinite;
+}
+.tag {
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 0.24em;
+  padding-bottom: 10px;
+}
+nav {
+  border-top: 4px double;
+  border-bottom: 2px solid;
+  padding: 10px;
+  text-transform: uppercase;
+}
+nav button {
+  font: inherit;
+  text-transform: uppercase;
+}
+.lead {
+  display: grid;
+  grid-template-columns: 1.05fr 1.13fr 0.57fr;
+  gap: 22px;
+  padding: 25px 0;
+  border-bottom: 4px double;
+}
+.rubric,
+small {
+  color: var(--red);
+}
+.lead h2 {
+  font:
+    800 clamp(58px, 6.35vw, 100px)/0.91 "Barlow Condensed",
+    sans-serif;
+  text-transform: uppercase;
+  letter-spacing: -0.04em;
+  margin: 13px 0;
+}
+.lead h2 em {
+  font-style: normal;
+  color: var(--red);
+}
+.intro {
+  font-size: clamp(18px, 1.65vw, 24px);
+  margin: 14px 0;
+}
+.inklink {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-bottom: 1px solid;
+}
+.portrait {
+  position: relative;
+  border: 1px solid;
+  padding: 4px;
+  overflow: hidden;
+  height: calc(100% - 26px);
+  min-height: 270px;
+  background: var(--ink);
+}
+.portrait img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  filter: grayscale(1) sepia(0.44) contrast(1.08);
+  animation: drift 12s ease-in-out infinite alternate;
+}
+.portrait:after {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border: 1px solid #ebddb985;
+  background: repeating-linear-gradient(0deg, transparent 0 2px, #20150018 3px);
+}
+.spark {
+  position: absolute;
+  right: 7%;
+  top: 7%;
+  color: var(--paper);
+  font-size: 40px;
+  animation: glint 4s ease-in-out infinite;
+}
+figcaption {
+  font-style: italic;
+  font-size: 16px;
+  margin-top: 4px;
+}
+aside {
+  border-left: 1px solid var(--line);
+  padding-left: 20px;
+}
+aside h3,
+footer h2,
+.sectionline h2 {
+  font:
+    400 44px/1.12 UnifrakturMaguntia,
+    serif;
+}
+aside h3 {
+  margin: 8px 0;
+}
+.index {
+  display: grid;
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+}
+.index strong,
+.works h3,
+.history h3 {
+  font:
+    800 30px/1.12 "Barlow Condensed",
+    sans-serif;
+}
+.index span {
+  font-style: italic;
+  font-size: 16px;
+}
+.sectionline {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 0 14px;
+}
+.sectionline:after {
+  content: "";
+  height: 1px;
+  background: var(--line);
+  flex: 1;
+}
+.works,
+.history {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 23px;
+  padding-bottom: 24px;
+  border-bottom: 4px double;
+}
+.works img {
+  width: 100%;
+  aspect-ratio: 2/1;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  filter: grayscale(0.85) sepia(0.35);
+  transition: filter 0.2s;
+}
+.works h3,
+.history h3 {
+  margin: 8px 0;
+}
+.works p,
+.history p {
+  margin-bottom: 12px;
+}
+.history article + article {
+  border-left: 1px solid var(--line);
+  padding-left: 18px;
+}
+footer {
+  text-align: center;
+  padding: 30px 0 0;
+}
+footer h2 {
+  font-size: 60px;
+  margin: 8px;
+}
+.mail {
+  border-bottom: 1px solid;
+}
+@keyframes drift {
+  to {
+    transform: scale(1.06) translateX(-0.6%);
+  }
+}
+@keyframes turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes glint {
+  50% {
+    opacity: 0.25;
+    transform: scale(0.6);
+  }
+}
+.paused * {
+  animation-play-state: paused !important;
+}
+@media (hover: hover) {
+  .works a:hover img {
+    filter: none;
+  }
+}
+@media (max-width: 800px) {
+  .lead {
+    grid-template-columns: 1fr 1fr;
+  }
+  .lead aside {
+    grid-column: 1/-1;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    border: 0;
+    padding: 0;
+  }
+  .lead aside .rubric,
+  .index span {
+    display: none;
+  }
+  .works {
+    grid-template-columns: 1fr 1fr;
+  }
+  .tag {
+    letter-spacing: 0.1em;
+  }
+}
+@media (max-width: 560px) {
+  main {
+    padding-top: 12px;
+  }
+  .folio,
+  .tag,
+  nav {
+    font-size: 10px;
+  }
+  .mast {
+    padding-top: 10px;
+  }
+  .crest {
+    font-size: 18px;
+  }
+  .lead {
+    gap: 15px;
+    grid-template-columns: 1fr;
+  }
+  .lead h2 {
+    font-size: 64px;
+  }
+  .lead h2 br {
+    display: none;
+  }
+  .lead h2 br:after {
+    content: " ";
+  }
+  .lead h2 {
+    max-width: 100%;
+  }
+  .portrait {
+    height: 330px;
+  }
+  .lead aside {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .lead aside h3 {
+    display: none;
+  }
+  .index strong {
+    font-size: 22px;
+  }
+  .works,
+  .history {
+    grid-template-columns: 1fr;
+  }
+  .history article + article {
+    border-left: 0;
+    border-top: 1px solid;
+    padding: 12px 0;
+  }
+  .sectionline {
+    gap: 10px;
+  }
+  .sectionline h2 {
+    font-size: 33px;
+  }
+  .sectionline small {
+    font-size: 11px;
+  }
+  .sectionline span {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+@keyframes press-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.lead > article,
+.lead > figure,
+.lead > aside {
+  animation: press-in 0.42s ease-out backwards;
+}
+.lead > figure {
+  animation-delay: 0.06s;
+}
+.lead > aside {
+  animation-delay: 0.12s;
+}
+.works article {
+  position: relative;
+}
+.index strong {
+  transition: transform 0.18s ease-out;
+}
+@media (hover: hover) {
+  .index:hover strong {
+    transform: translateX(3px);
+  }
+}
+@supports (animation-timeline: view()) {
+  .works article,
+  .history article {
+    animation: press-in linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 80%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lead > *,
+  .works article,
+  .history article {
+    animation: none !important;
+  }
+}
+/* The front page uses the heavy rules, compact titles and gold initial of the references. */
+.mast h1{font:900 clamp(30px,6.7vw,99px)/1 Georgia,serif;text-transform:uppercase;letter-spacing:-.075em;text-shadow:.018em 0 currentColor}
+.mast h1 span{color:#a77c23}.mast{padding-block:14px 6px;border-top:3px solid}
+.crest{color:var(--ink);font-size:clamp(22px,4.4vw,62px)}
+.tag{border-bottom:1px solid}.lead{border:3px double var(--ink);padding:clamp(12px,1.65vw,23px);margin-top:10px;gap:16px}
+.lead .rubric,.directory button[aria-pressed=true]{background:var(--ink);color:var(--paper)}.lead .rubric{display:inline-block;padding:4px 7px;letter-spacing:.07em}
+.lead h2 em{color:var(--ink)}.intro::first-letter{font-size:2.25em;float:left;line-height:.88;margin-right:3px;font-weight:bold}
+.archive{border:1px solid;border-top:4px double;margin-bottom:18px}
+.directory{display:grid;grid-template-columns:repeat(5,1fr);border-bottom:3px double}
+.directory button{padding:10px;text-align:left;border-right:1px solid var(--line)}.directory button:last-child{border:0}.directory strong,.clipping h3{display:block;font:800 26px/1 "Barlow Condensed",sans-serif}
+.directory small{display:block;font-size:11px;margin-bottom:4px;text-transform:uppercase}.directory button[aria-pressed=true] small{color:#e1c68c}
+.clipping{display:grid;grid-template-columns:1fr 1.35fr;gap:20px;padding:18px}.clipping h3{text-transform:uppercase;font-size:clamp(35px,4vw,65px);line-height:.96;margin:8px 0}.clipping h4{font:700 20px/1.3 var(--reading-font);border-top:1px solid;margin-top:12px;padding-top:9px}.clipping p{margin:6px 0 14px}.clipping figure img{width:100%;border:4px double;filter:sepia(.45) saturate(.65)}
+.paused .history article{animation:none!important}
+@media(prefers-reduced-motion:no-preference){.clipping{animation:press-in .2s ease-out}}
+.paused .clipping{animation:none!important}
+@media(max-width:650px){.directory{grid-template-columns:repeat(2,1fr)}.directory button{border-bottom:1px solid var(--line)}.directory strong{font-size:21px}.clipping{grid-template-columns:1fr}.mast{gap:3px}.mast h1{font-size:7vw}.lead .rubric{font-size:12px}}
+main{max-width:1020px;padding:clamp(10px,2vw,25px);color:var(--ink)}
+@media (min-width: 801px) {
+  main {
+
+
+  }
+}
+.banner{display:grid;grid-template-columns:13% 1fr;align-items:center;text-align:center;border-bottom:3px double}.banner img,.bulletin img,.briefs img{width:100%;mix-blend-mode:multiply}.banner h1{font:900 clamp(27px,7.9vw,81px)/1 Georgia,serif;letter-spacing:-.085em;text-transform:uppercase;white-space:nowrap;text-shadow:.025em 0}.banner h1 b{color:#be8c20}.dateline{display:flex;align-items:center;gap:8px;font:bold 12px Georgia}.dateline:before,.dateline:after{content:"";flex:1;border-top:3px double}.banner p{font:bold clamp(8px,1.3vw,15px) Georgia;text-transform:uppercase;margin:6px 0}
+.bulletin{display:grid;grid-template-columns:1.22fr 1fr 1fr 1fr 1fr .55fr;align-items:center;padding:7px 0;gap:6px;font:700 clamp(11px,1.5vw,16px)/1.05 var(--reading-font)}.bulletin div{border-left:2px dotted;padding-left:9px}.bulletin strong,.bulletin b,.splash strong{background:#201910;color:#efdcba;text-transform:uppercase;font:800 clamp(18px,3.7vw,42px)/1 "Barlow Condensed";text-align:center;padding:6px}.bulletin b{font-size:clamp(14px,2.4vw,27px)}.bulletin h3{font:800 1.4em/1 "Barlow Condensed"}.bulletin button{text-decoration:underline}
+.front{border:3px solid;padding:1.4%;container-type:inline-size}.front h2,.front h3{font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase}.front h2{font-size:18.1cqw;line-height:.8;letter-spacing:-.04em;text-align:center;transform:scaleX(1.22);width:82%;margin:0 auto 1.6%}.splash{display:grid;grid-template-columns:2.08fr 1fr;gap:1.5%}.splash figure{position:relative;overflow:hidden;min-height:0;aspect-ratio:606/579;align-self:start;width:100%}.splash figure video{display:block;width:100%;height:100%;object-fit:cover;object-position:center 20%}.splash h3{font-size:6.3cqw;line-height:.93}.splash strong{display:block;margin:8px 0;outline:1px solid;outline-offset:-4px}.front p,.briefs li{font:400 clamp(15px,1.95cqw,20px)/1.4 var(--reading-font)}.splash p{text-align:start}.splash p:first-letter{float:left;font:bold 3.5em/.82 Georgia;margin-right:4px}.briefs{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4%;border-top:4px solid;padding-top:1%;margin-top:1%}.briefs article+article{border-left:2px dotted;padding-left:5%}.briefs h3{font-size:4.6cqw;line-height:.96;margin-bottom:7px}.briefs li{margin-bottom:6px}.edition-nav{display:flex;justify-content:space-around;flex-wrap:wrap;margin-top:9px;font-size:clamp(12px,2vw,22px)}@media(max-width:600px){.bulletin{grid-template-columns:1fr 1fr 1fr}.bulletin b,.bulletin img,.bulletin div:first-of-type{display:none}.splash{grid-template-columns:1.2fr 1fr}.splash h3{font-size:8cqw}.splash strong{font-size:18px}.briefs{grid-template-columns:1fr}.briefs article+article{border-left:0;border-top:1px dotted;padding:8px 0}.briefs h3{font-size:28px}.briefs img{width:50%}.front h2{margin-top:5px}}
+
+
+
+
+.press-nameplate {
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: 13% minmax(0,1fr);
+  align-items: center;
+  border-bottom: 3px double currentColor;
+}
+.press-crest {
+  width: 100%;
+  height: auto;
+  align-self: start;
+  margin-top: 1.5cqw;
+}
+.press-lettering { text-align: center; padding-bottom: .6cqw; }
+.press-rule { display: flex; align-items: end; gap: .8cqw; }
+.press-rule span {
+  flex: 1;
+  border-bottom: .5cqw double currentColor;
+  font: bold 1.35cqw/1.3 Georgia,serif;
+  text-align: left;
+}
+.press-rule span:last-child { text-align: right; }
+.press-rule i { font: 4.6cqw/.85 UnifrakturMaguntia,serif; }
+.press-lettering h1 {
+  margin: 0;
+  font: 900 10.3cqw/.98 Georgia,serif;
+  letter-spacing: -.075em;
+  text-transform: uppercase;
+  text-shadow: .023em 0 currentColor, -.012em 0 currentColor;
+  white-space: nowrap;
+}
+.press-lettering h1 b { color: var(--gold); text-shadow: .025em .014em #302719; }
+.press-lettering p { margin: 0; font: bold 1.5cqw/1.1 Georgia,serif; text-transform: uppercase; }
+
+
+
+
+
+
