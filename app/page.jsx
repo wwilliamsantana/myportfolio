@@ -41,6 +41,14 @@ export default function Paper() {
         </div>
         <Archive />
       </section>
+      <section id="oficina"><div className="sectionline"><small>SUPLEMENTO TÉCNICO</small><h2>Oficina do engenheiro</h2></div><div className="history"><article><small>INTERFACES</small><h3>Da tela ao componente</h3><p>React, Next.js e TypeScript sustentam meus projetos de interface. Uso Tailwind CSS para o layout e Framer Motion para dar ritmo às transições.</p></article><article><small>INTEGRAÇÕES</small><h3>Do pedido à resposta</h3><p>Na Evertec, trabalhei com APIs REST em Python e Java. Na AWS, tive contato com Lambda, API Gateway e DynamoDB.</p></article><article><small>OPERAÇÃO</small><h3>Nos bastidores</h3><p>Git acompanhava as mudanças de código, Jenkins executava os pipelines e os logs do CloudWatch ajudavam a investigar falhas.</p></article>
+          <article>
+            <small>IA E REFATORAÇÃO</small>
+            <h3>Da sugestão à revisão</h3>
+            <p>Uso ferramentas de IA para explorar soluções, investigar falhas e refatorar código. Reviso as sugestões e verifico se as mudanças preservam o comportamento da aplicação.</p>
+          </article>
+        </div>
+      </section>
       <section id="trajetoria">
         <div className="sectionline">
           <small>CADERNO II</small>

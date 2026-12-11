@@ -488,3 +488,15 @@ main{max-width:1020px;padding:clamp(10px,2vw,25px);color:var(--ink)}
 
 
 
+.front .cover-profile { font-weight: 700; }
+
+@media (min-width: 561px) {
+  #oficina .history {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #oficina .history article:nth-child(odd) {
+    border-left: 0;
+    padding-left: 0;
+  }
+}
