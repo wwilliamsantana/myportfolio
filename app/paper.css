@@ -497,6 +497,19 @@ main{max-width:1020px;padding:clamp(10px,2vw,25px);color:var(--ink)}
 
 
 
+/* Soften the ink chips in the mask while keeping the letterforms sharp. */
+@media screen and (forced-colors: none) {
+  :where(.press-lettering h1, .front h2, .front h3, .sectionline h2, .clipping h3, footer h2) {
+    mask-image: url("/images/ink-wear-soft.svg");
+    mask-mode: alpha;
+    mask-repeat: repeat;
+    mask-size: 192px 192px;
+  }
+}
+
+
+
+
 .front .cover-profile { font-weight: 700; }
 
 @media (min-width: 561px) {
