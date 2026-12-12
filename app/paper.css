@@ -21,6 +21,15 @@ body {
   margin: 0;
   position: relative;
   background-color: var(--paper-base);
+  background-image:
+    url("/images/newspaper-texture.webp"),
+    radial-gradient(ellipse at 18% 80px, #9e6b3f65, transparent 320px),
+    radial-gradient(ellipse at 92% 180px, #9e6b3f55, transparent 430px),
+    linear-gradient(to bottom, #a4714870, transparent 105px, transparent calc(100% - 80px), #a471485e),
+    linear-gradient(to right, var(--paper-aged), var(--paper-light) 12%, var(--paper-base) 58%, var(--paper-light) 88%, var(--paper-aged));
+  background-blend-mode: soft-light, normal, normal, normal, normal;
+  background-size: 512px 512px, auto, auto, auto, auto;
+  background-repeat: repeat, no-repeat, no-repeat, no-repeat, no-repeat;
   color: var(--ink);
   font:
     18px/1.55 var(--reading-font);
@@ -438,8 +447,8 @@ footer h2 {
 main{max-width:1020px;padding:clamp(10px,2vw,25px);color:var(--ink)}
 @media (min-width: 801px) {
   main {
-
-
+    zoom: 0.9;
+    min-height: calc(100vh / 0.9);
   }
 }
 .banner{display:grid;grid-template-columns:13% 1fr;align-items:center;text-align:center;border-bottom:3px double}.banner img,.bulletin img,.briefs img{width:100%;mix-blend-mode:multiply}.banner h1{font:900 clamp(27px,7.9vw,81px)/1 Georgia,serif;letter-spacing:-.085em;text-transform:uppercase;white-space:nowrap;text-shadow:.025em 0}.banner h1 b{color:#be8c20}.dateline{display:flex;align-items:center;gap:8px;font:bold 12px Georgia}.dateline:before,.dateline:after{content:"";flex:1;border-top:3px double}.banner p{font:bold clamp(8px,1.3vw,15px) Georgia;text-transform:uppercase;margin:6px 0}
