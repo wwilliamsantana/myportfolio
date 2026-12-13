@@ -1,13 +1,13 @@
 # O Profeta Diário
+<img width="250" alt="Retrato de William Santana em sépia" src="https://github.com/user-attachments/assets/fb579075-9a50-4f57-b337-dae2bbad0012" />
+<br>
 
 **Edição especial de portfólio · Aracaju, Sergipe**  
 *Por William Santana*
 
 ## O alquimista do código
 
-**ARACAJU** — A fotografia da primeira página se mexeu. Foi por esse detalhe que o projeto começou.
-
-Sempre gostei das fotografias que ganham vida nas capas do *Profeta Diário*, do universo de Harry Potter. Quando decidi recriar meu portfólio, quis trazer essa ideia para a web. A fotografia em movimento virou a abertura de uma edição sobre minha trajetória, os projetos que desenvolvi e as decisões que tomei pelo caminho. [Ver o retrato em movimento](https://github.com/wwilliamsantana/myportfolio/blob/main/public/retrato-magico.mp4)
+Sempre gostei das fotografias que ganham vida nas capas do *Profeta Diário*, do universo de Harry Potter. Quando decidi recriar meu portfólio, quis trazer essa ideia para a web. A fotografia em movimento virou a abertura de uma edição sobre minha trajetória, os projetos que desenvolvi e as decisões que tomei pelo caminho.
 
 ## Nesta edição
 
