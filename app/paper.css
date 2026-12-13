@@ -7,6 +7,7 @@
   --paper-base: #EBD0A7;
   --paper-light: #F4DFBB;
   --paper-aged: #C49C70;
+  --paper-texture: url("/images/newspaper-texture.webp");
   --red: #812d23;
   --line: color-mix(in srgb, var(--ink-secondary) 74%, var(--paper));
   --paper: #E8D5B2;
@@ -16,13 +17,16 @@
 }
 html {
   scroll-behavior: smooth;
+  /* Keep the exposed canvas consistent with the paper during overscroll. */
+  background: var(--paper-texture) 0 0 / 512px 512px repeat var(--paper-base);
+  background-blend-mode: soft-light;
 }
 body {
   margin: 0;
   position: relative;
   background-color: var(--paper-base);
   background-image:
-    url("/images/newspaper-texture.webp"),
+    var(--paper-texture),
     radial-gradient(ellipse at 18% 80px, #9e6b3f65, transparent 320px),
     radial-gradient(ellipse at 92% 180px, #9e6b3f55, transparent 430px),
     linear-gradient(to bottom, #a4714870, transparent 105px, transparent calc(100% - 80px), #a471485e),
