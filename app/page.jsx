@@ -58,9 +58,9 @@ export default function Paper() {
         <div className="history">
           {[
             [
-              "JUN · 2025",
-              "UniCesumar",
-              "Concluiu o bacharelado em Engenharia de Software, com formação em algoritmos, estruturas de dados e desenvolvimento web. A graduação deu base para projetar aplicações e organizar o código de forma que ele possa evoluir.",
+              "NOV · 2025 — FEV · 2026",
+              "Evertec Brasil",
+              "Desenvolveu APIs REST em Python e Java e teve experiência prática com serviços da AWS, como Lambda, API Gateway, DynamoDB e S3. Usou o CloudWatch para investigar falhas e trabalhou com pipelines de CI/CD no Jenkins.",
             ],
             [
               "SET — NOV · 2025",
@@ -68,9 +68,9 @@ export default function Paper() {
               "No estágio de TI, fez a triagem de chamados e diagnosticou incidentes em sistemas, softwares e equipamentos usados pelas equipes internas. Documentou procedimentos de suporte, ajudou a identificar problemas recorrentes e orientou um estagiário.",
             ],
             [
-              "NOV · 2025 — FEV · 2026",
-              "Evertec Brasil",
-              "Desenvolveu APIs REST em Python e Java e teve experiência prática com serviços da AWS, como Lambda, API Gateway, DynamoDB e S3. Usou o CloudWatch para investigar falhas e trabalhou com pipelines de CI/CD no Jenkins.",
+              "JUN · 2025",
+              "UniCesumar",
+              "Concluiu o bacharelado em Engenharia de Software, com formação em algoritmos, estruturas de dados e desenvolvimento web. A graduação deu base para projetar aplicações e organizar o código de forma que ele possa evoluir.",
             ],
           ].map(([date, title, desc]) => (
             <article key={title}>
@@ -85,12 +85,12 @@ export default function Paper() {
         <small>CADERNO III · CORRESPONDÊNCIA</small>
         <h2>Cartas à redação</h2>
         <a className="mail" href="mailto:euwilliamsantana@gmail.com">
-          euwilliamsantana@gmail.com ↗
+          euwilliamsantana@gmail.com
         </a>
         <div className="flex justify-center gap-6 mt-4">
-          <a href="https://github.com/wwilliamsantana">GitHub ↗</a>
-          <a href="https://linkedin.com/in/wwilliamsantana">LinkedIn ↗</a>
-          <a href="#capa">Voltar à capa ↑</a>
+          <a href="https://github.com/wwilliamsantana">GitHub</a>
+          <a href="https://linkedin.com/in/wwilliamsantana">LinkedIn</a>
+          <a href="#capa">Voltar à capa</a>
         </div>
       </footer>
     </main>
