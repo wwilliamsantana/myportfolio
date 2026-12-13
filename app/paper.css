@@ -526,3 +526,13 @@ main{max-width:1020px;padding:clamp(10px,2vw,25px);color:var(--ink)}
     padding-left: 0;
   }
 }
+
+.link-wand {
+  display: inline-block;
+  width: .95em;
+  height: .95em;
+  margin-inline-start: .22em;
+  vertical-align: -.08em;
+  background-color: currentColor;
+  mask: url("/images/varinha.svg") center / contain no-repeat;
+}

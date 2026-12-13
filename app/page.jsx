@@ -25,7 +25,7 @@ export default function Paper() {
     <main className={paused ? "paused" : ""} id="capa">
       <header className="plate">
         <Masthead />
-        <div className="bulletin"><strong>Exclusivo</strong><b>Magos da<br/>tecnologia</b><div><h3>Da redação</h3>Aracaju · Brasil<br/>Edição de portfólio</div><div><h3>Nesta edição</h3><a href="#projetos">Cinco projetos ↗</a><br/><a href="#oficina">Ferramentas ↗</a></div><div><h3>Primeira edição</h3>Nº 001 · Dezembro<br/><button aria-pressed={paused} onClick={()=>setPaused(!paused)}>{paused?"Retomar":"Pausar"} animação</button></div><img src="/images/selo-profeta.svg" alt=""/></div>
+        <div className="bulletin"><strong>Exclusivo</strong><b>Magos da<br/>tecnologia</b><div><h3>Da redação</h3>Aracaju · Brasil<br/>Edição de portfólio</div><div><h3>Nesta edição</h3><a href="#projetos">Cinco projetos<span className="link-wand" aria-hidden="true" /></a><br/><a href="#oficina">Ferramentas<span className="link-wand" aria-hidden="true" /></a></div><div><h3>Primeira edição</h3>Nº 001 · Dezembro<br/><button aria-pressed={paused} onClick={()=>setPaused(!paused)}>{paused?"Retomar":"Pausar"} animação</button></div><img src="/images/selo-profeta.svg" alt=""/></div>
       </header>
       <section className="front">
         <h2>O alquimista<br/>do código</h2>
